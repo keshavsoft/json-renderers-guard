@@ -1,6 +1,6 @@
 {
   "name": "json-renderers-guard",
-  "version": "1.5.3",
+  "version": "1.6.1",
   "description": "Shared input contracts and validation for JSON renderer packages",
   "type": "module",
   "main": "./src/index.js",
@@ -21,5 +21,8 @@
   ],
   "scripts": {
     "test": "node --test"
+  },
+  "dependencies": {
+    "declarative-definitions": "^1.2.1"
   }
 }
