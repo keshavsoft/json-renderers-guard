@@ -22,6 +22,7 @@ const ifDoNotFound = (inType) => {
 
 const validateType = (config) => {
     const localConfig = config?.inConfig ?? config;
+    console.log("localConfig : ", localConfig);
 
     if (!localConfig || typeof localConfig !== "object") {
         throw new TypeError("Config must be an object");
@@ -38,9 +39,9 @@ const validateType = (config) => {
     };
 
     if (localType.includes(".")) {
-        ifDotFound(inType);
+        ifDotFound(localType);
     } else {
-        ifDoNotFound(inType);
+        ifDoNotFound(localType);
     };
 
     return true;
